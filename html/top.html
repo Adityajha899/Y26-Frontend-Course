@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KL University - Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* Header */
+        header {
+            background-color: #142b55;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #e5a000;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #142b55;
+        }
+
+        /* Welcome Section */
+        .hero {
+            background: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ), url("https://images.unsplash.com/photo-1562774053-701939374585?w=1400");
+
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            color: white;
+            text-align: center;
+            padding-top: 130px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #142b55;
+            margin-bottom: 20px;
+        }
+
+        /* Courses */
+        .courses {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .course-box {
+            background-color: white;
+            width: 220px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        .course-box h3 {
+            color: #e5a000;
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+        #contact {
+            background-color: #e8e8e8;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #142b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>KL UNIVERSITY</h1>
+        <p>Knowledge, Leadership and Excellence</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#campus">Campus</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Welcome Section -->
+    <div class="hero" id="home">
+        <h2>Welcome to KL University</h2>
+        <p>Empowering Students Through Quality Education</p>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About KL University</h2>
+        <p>
+            KL University is a leading educational institution
+            located in Andhra Pradesh, India. It provides quality
+            education, modern infrastructure, research opportunities
+            and excellent learning experiences for students.
+        </p>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses">
+        <h2>Our Popular Courses</h2>
+
+        <div class="courses">
+
+            <div class="course-box">
+                <h3>B.Tech</h3>
+                <p>Engineering and Technology</p>
+            </div>
+
+            <div class="course-box">
+                <h3>MBA</h3>
+                <p>Business Administration</p>
+            </div>
+
+            <div class="course-box">
+                <h3>BBA</h3>
+                <p>Business Management</p>
+            </div>
+
+            <div class="course-box">
+                <h3>BCA</h3>
+                <p>Computer Applications</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Campus Section -->
+    <section id="campus">
+        <h2>Our Campus</h2>
+        <p>
+            Experience a vibrant campus with modern classrooms,
+            laboratories, libraries, sports facilities and
+            student activities.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p><b>KL University</b></p>
+        <p>Vaddeswaram, Guntur, Andhra Pradesh, India</p>
+        <p>Website: www.kluniversity.in</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 KL University. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
